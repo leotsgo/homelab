@@ -24,7 +24,7 @@ spec:
         - name: ghcr-pull
       containers:
         - name: game
-          image: ghcr.io/hopwing/hopwing-game:sha-525567f
+          image: ghcr.io/hopwing/hopwing-game:sha-01af02f
           resources:
             requests:
               memory: 16Mi
